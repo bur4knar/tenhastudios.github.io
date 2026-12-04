@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="dark light" />
+  <meta name="robots" content="index, follow" />
+  <title>Privacy Policy — FENESTRA (Tenha Studio)</title>
+  <style>
+    :root {
+      --bg: #070b14;
+      --surface: #0f1626;
+      --surface-alt: #151f34;
+      --border: #253352;
+      --text: #e8eefc;
+      --muted: #9eb0d1;
+      --accent: #38f2ff;
+      --accent-soft: rgba(56, 242, 255, 0.12);
+      --amber: #ffc845;
+      --radius: 14px;
+    }
+
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f6f8fc;
+        --surface: #ffffff;
+        --surface-alt: #eef2fa;
+        --border: #d5dfef;
+        --text: #111827;
+        --muted: #4b5c78;
+        --accent: #006d87;
+        --accent-soft: rgba(0, 109, 135, 0.1);
+        --amber: #9a5b00;
+      }
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.68;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .wrap {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 2rem 1.25rem 4rem;
+    }
+
+    header.hero {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.75rem;
+      margin-bottom: 1.5rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 1rem;
+    }
+
+    .brand-eyebrow {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 0.25rem 0.65rem;
+      border-radius: 999px;
+      margin-bottom: 0.65rem;
+    }
+
+    h1 {
+      margin: 0 0 0.4rem;
+      font-size: clamp(1.65rem, 3.5vw, 2.2rem);
+      line-height: 1.2;
+    }
+
+    .meta {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    .meta code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.86rem;
+      background: var(--surface-alt);
+      padding: 0.12rem 0.42rem;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+    }
+
+    .lang-switch {
+      display: inline-flex;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      background: var(--surface-alt);
+      padding: 0.2rem;
+      gap: 0.2rem;
+    }
+
+    .lang-switch button {
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      font: inherit;
+      font-size: 0.85rem;
+      font-weight: 600;
+      padding: 0.35rem 0.8rem;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+
+    .lang-switch button[aria-pressed="true"] {
+      background: var(--accent);
+      color: #06101b;
+    }
+
+    main section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.5rem 1.75rem;
+      margin-bottom: 1.15rem;
+    }
+
+    h2 {
+      margin: 0 0 0.75rem;
+      font-size: 1.22rem;
+      color: var(--accent);
+    }
+
+    h3 {
+      margin: 1.15rem 0 0.45rem;
+      font-size: 1rem;
+      color: var(--text);
+    }
+
+    p {
+      margin: 0 0 0.8rem;
+    }
+
+    p:last-child, ul:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      margin: 0.4rem 0 0.9rem;
+      padding-left: 1.25rem;
+    }
+
+    li {
+      margin-bottom: 0.4rem;
+    }
+
+    a {
+      color: var(--accent);
+      text-underline-offset: 3px;
+    }
+
+    .callout {
+      background: var(--surface-alt);
+      border-left: 3px solid var(--amber);
+      border-radius: 8px;
+      padding: 0.85rem 1rem;
+      margin: 0.9rem 0;
+      font-size: 0.95rem;
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      margin: 0.9rem 0;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 520px;
+      font-size: 0.92rem;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 0.7rem 0.85rem;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    thead th {
+      background: var(--surface-alt);
+      font-weight: 700;
+    }
+
+    tbody tr:last-child td {
+      border-bottom: 0;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.88rem;
+      margin-top: 2rem;
+    }
+
+    [hidden] {
+      display: none !important;
+    }
+
+    @media (max-width: 600px) {
+      header.hero, main section {
+        padding: 1.25rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <div>
+        <span class="brand-eyebrow">Tenha Studio • Google Play</span>
+        <h1 id="page-title">Privacy Policy — FENESTRA</h1>
+        <p class="meta">
+          <span data-en="Application:" data-tr="Uygulama:">Application:</span>
+          <strong>FENESTRA</strong> (<code>com.tenhastudio.fenestra</code>) &middot;
+          <span data-en="Developer:" data-tr="Geliştirici:">Developer:</span>
+          <strong>Tenha Studio</strong><br />
+          <span data-en="Effective / Last Updated Date: December 4, 2026" data-tr="Yürürlük / Son Güncelleme Tarihi: 4 Aralık 2026">
+            Effective / Last Updated Date: December 4, 2026
+          </span>
+        </p>
+      </div>
+      <div class="lang-switch" role="group" aria-label="Language selector">
+        <button id="btn-en" type="button" aria-pressed="true">English</button>
+        <button id="btn-tr" type="button" aria-pressed="false">Türkçe</button>
+      </div>
+    </header>
+
+    <!-- ENGLISH VERSION (DEFAULT FOR GOOGLE PLAY REVIEW) -->
+    <main id="content-en">
+      <section>
+        <h2>1. Overview</h2>
+        <p>
+          This Privacy Policy describes how <strong>Tenha Studio</strong> ("we", "us", or "our") handles information
+          when you play the mobile game <strong>FENESTRA</strong> (Android package ID:
+          <code>com.tenhastudio.fenestra</code>) distributed on Google Play.
+        </p>
+        <div class="callout">
+          <strong>Summary:</strong> FENESTRA does not require registration or user accounts, and Tenha Studio does not
+          collect or store your personal data on developer-owned servers. Game progress is saved locally on your device.
+          The Android version uses <strong>Google AdMob</strong> to display interstitial advertisements.
+        </div>
+      </section>
+
+      <section>
+        <h2>2. Information Handled by Tenha Studio (On-Device Local Storage)</h2>
+        <p>
+          Tenha Studio does <strong>not</strong> operate user accounts, login systems, or developer-hosted analytics or
+          tracking servers. We do not directly collect your name, email address, phone number, contacts, photos, or
+          precise GPS location.
+        </p>
+        <p>
+          To let you continue your game smoothly, FENESTRA stores gameplay data <strong>exclusively on your device</strong>
+          using local client storage (Android Preferences / WebView local storage):
+        </p>
+        <ul>
+          <li>Completed chapters, best completion times, collected Prism Shards, and Alchemy Codex discoveries</li>
+          <li>Chaos Arena high scores, best wave, and best rank</li>
+          <li>In-game preferences (language, audio volumes, mute state, screen shake, and touch control layout)</li>
+        </ul>
+        <p>
+          <strong>Data Retention &amp; Deletion:</strong> Because this save data stays solely on your device, you can
+          delete it at any time by clearing the app's storage in your Android device Settings or by uninstalling
+          FENESTRA. Because no user accounts exist on our servers, no remote account deletion is required.
+        </p>
+      </section>
+
+      <section>
+        <h2>3. Third-Party Advertising (Google AdMob)</h2>
+        <p>
+          The Google Play (Android) version of FENESTRA integrates the <strong>Google Mobile Ads SDK (AdMob)</strong>,
+          provided by Google LLC, to serve full-screen interstitial advertisements during natural gameplay breaks.
+        </p>
+        <p>
+          When serving ads, Google AdMob and its certified ad technology partners may automatically collect and process
+          the following categories of data:
+        </p>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Data Category</th>
+                <th>Examples</th>
+                <th>Purpose</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Device or Other IDs</strong></td>
+                <td>Android Advertising ID (AAID), App Set ID</td>
+                <td>Ad serving, ad personalization (with consent), frequency capping, fraud prevention</td>
+              </tr>
+              <tr>
+                <td><strong>Approximate Location</strong></td>
+                <td>Coarse location inferred from IP address (never precise GPS)</td>
+                <td>Regional ad delivery, compliance, security, and fraud prevention</td>
+              </tr>
+              <tr>
+                <td><strong>App Activity &amp; Ad Interactions</strong></td>
+                <td>Ad impressions, ad taps/clicks, app launch events</td>
+                <td>Ad performance measurement, analytics, and preventing invalid traffic</td>
+              </tr>
+              <tr>
+                <td><strong>App Info &amp; Diagnostics</strong></td>
+                <td>Crash logs, hang rate, SDK performance telemetry</td>
+                <td>SDK stability, troubleshooting, and security</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>Android Advertising ID Compliance</h3>
+        <ul>
+          <li>The resettable Android Advertising ID (AAID) is never linked to persistent device identifiers (such as IMEI, MAC address, or Android SSAID).</li>
+          <li>We do not associate the Advertising ID with personally identifiable information.</li>
+          <li>FENESTRA respects your Android system choices, including <em>Reset advertising ID</em>, <em>Delete advertising ID</em>, and <em>Opt out of Ads Personalization</em>.</li>
+        </ul>
+
+        <h3>Data Security in Transit</h3>
+        <p>
+          All network data transmitted by the Google Mobile Ads SDK is encrypted in transit using modern transport
+          security protocols (HTTPS / TLS).
+        </p>
+
+        <h3>Google Privacy &amp; Partner Policies</h3>
+        <ul>
+          <li>
+            How Google uses information from sites or apps that use its services:
+            <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">
+              https://policies.google.com/technologies/partner-sites
+            </a>
+          </li>
+          <li>
+            Google Privacy Policy:
+            <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">
+              https://policies.google.com/privacy
+            </a>
+          </li>
+          <li>
+            Google AdMob &amp; AdSense Policies:
+            <a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener noreferrer">
+              https://support.google.com/admob/answer/6128543
+            </a>
+          </li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>4. Consent Management (EEA, UK, Switzerland / GDPR &amp; US State Privacy)</h2>
+        <p>
+          For users in the European Economic Area (EEA), the United Kingdom, and Switzerland, FENESTRA uses the
+          <strong>Google User Messaging Platform (UMP) SDK</strong> to request and record your consent choices before
+          serving personalized ads or accessing mobile identifiers where required by law.
+        </p>
+        <h3>How to Manage or Opt Out of Personalized Ads</h3>
+        <ul>
+          <li>
+            <strong>Android Device Settings:</strong> Open <em>Settings &gt; Google &gt; Ads</em> (or
+            <em>Settings &gt; Privacy &gt; Ads</em>) to reset or delete your Advertising ID or opt out of personalized
+            advertising.
+          </li>
+          <li>
+            <strong>Google Ad Settings:</strong> Manage Google ad personalization directly at
+            <a href="https://adssettings.google.com/" target="_blank" rel="noopener noreferrer">
+              https://adssettings.google.com/
+            </a>.
+          </li>
+          <li>
+            <strong>Resetting Consent:</strong> Clearing FENESTRA's app data in Android Settings resets your local
+            consent state so the UMP consent form can be shown again where applicable.
+          </li>
+        </ul>
+        <p>
+          Depending on your region (such as under the EU/UK GDPR or California CCPA/CPRA), you may have rights to
+          access, erase, restrict, or object to processing of your personal data, withdraw consent at any time, and not
+          be discriminated against for exercising your privacy rights.
+        </p>
+      </section>
+
+      <section>
+        <h2>5. Children's Privacy (General Audience 13+)</h2>
+        <p>
+          FENESTRA is intended for a <strong>General Audience aged 13 and older</strong> (configured with Google Mobile
+          Ads content rating <code>Teen</code> and non-child-directed treatment). The app is not directed to children
+          under the age of 13 (or under the applicable digital age of consent in the EEA/UK).
+        </p>
+        <p>
+          We do not knowingly collect personal information from children under 13. If you are a parent or guardian and
+          believe your child has provided personal information, please contact us using the email below and we will
+          promptly assist.
+        </p>
+      </section>
+
+      <section>
+        <h2>6. Changes to This Privacy Policy</h2>
+        <p>
+          We may update this Privacy Policy from time to time to reflect changes in our app, SDKs, or legal
+          requirements. Any updates will be posted on this page with a revised "Last Updated" date.
+        </p>
+      </section>
+
+      <section>
+        <h2>7. Contact Us</h2>
+        <p>
+          If you have any questions, requests, or concerns regarding this Privacy Policy or data practices in
+          <strong>FENESTRA</strong>, please contact the developer:
+        </p>
+        <ul>
+          <li><strong>Developer:</strong> Tenha Studio</li>
+          <li><strong>Application:</strong> FENESTRA (<code>com.tenhastudio.fenestra</code>)</li>
+          <li>
+            <strong>Privacy Contact Email:</strong>
+            <a href="mailto:contact@tenhastudio.com">contact@tenhastudio.com</a>
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <!-- TURKISH TRANSLATION (OPTIONAL SWITCH FOR TURKISH USERS) -->
+    <main id="content-tr" hidden>
+      <section>
+        <h2>1. Genel Bakış</h2>
+        <p>
+          Bu Gizlilik Politikası, Google Play üzerinden sunulan <strong>FENESTRA</strong>
+          (Android paket adı: <code>com.tenhastudio.fenestra</code>) mobil oyununu oynarken <strong>Tenha Studio</strong>
+          tarafından bilgilerin nasıl işlendiğini açıklar.
+        </p>
+        <div class="callout">
+          <strong>Özet:</strong> FENESTRA hesap oluşturma veya giriş gerektirmez; Tenha Studio kendi sunucularında
+          kişisel veri toplamaz veya saklamaz. Oyun ilerlemesi yalnızca cihazınızda yerel olarak tutulur. Android
+          sürümü, geçiş reklamları göstermek için <strong>Google AdMob</strong> kullanır.
+        </div>
+      </section>
+
+      <section>
+        <h2>2. Tenha Studio Tarafından İşlenen Veriler (Cihaz İçi Yerel Depolama)</h2>
+        <p>
+          Tenha Studio kullanıcı hesabı, oturum açma sistemi veya geliştiriciye ait takip/analitik sunucusu işletmez.
+          Adınız, e-posta adresiniz, telefon numaranız, rehberiniz, fotoğraflarınız veya hassas GPS konumunuz
+          doğrudan tarafımızca toplanmaz.
+        </p>
+        <p>
+          Oyun deneyiminizi korumak için FENESTRA aşağıdaki oyun verilerini <strong>yalnızca kendi cihazınızda</strong>
+          yerel depolama (Android Preferences / WebView localStorage) kullanarak saklar:
+        </p>
+        <ul>
+          <li>Tamamlanan bölümler, en iyi süreler, toplanan Prizma Parçaları ve Simya Rehberi keşifleri</li>
+          <li>Kaos Arenası en yüksek skor, dalga ve derece kayıtları</li>
+          <li>Oyun içi tercihler (dil, ses seviyeleri, sessize alma, ekran sarsıntısı ve dokunmatik kontrol düzeni)</li>
+        </ul>
+        <p>
+          <strong>Veri Saklama ve Silme:</strong> Tüm kayıtlar yalnızca cihazınızda tutulduğundan Android cihaz
+          Ayarlarından uygulama verilerini temizleyerek veya FENESTRA'yı kaldırarak tüm yerel verileri dilediğiniz zaman
+          silebilirsiniz. Sunucularımızda kullanıcı hesabı bulunmadığından uzaktan hesap silme işlemi gerekmez.
+        </p>
+      </section>
+
+      <section>
+        <h2>3. Üçüncü Taraf Reklamcılık (Google AdMob)</h2>
+        <p>
+          FENESTRA'nın Google Play (Android) sürümü, oyun içi doğal geçiş noktalarında tam ekran geçiş reklamları
+          göstermek amacıyla Google LLC tarafından sağlanan <strong>Google Mobile Ads SDK (AdMob)</strong> kullanır.
+        </p>
+        <p>
+          Reklam gösterimi sırasında Google AdMob ve sertifikalı reklam iş ortakları aşağıdaki veri kategorilerini
+          otomatik olarak toplayabilir ve işleyebilir:
+        </p>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Veri Kategorisi</th>
+                <th>Örnekler</th>
+                <th>Kullanım Amacı</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Cihaz ve Diğer Kimlikler</strong></td>
+                <td>Android Reklam Kimliği (AAID), App Set ID</td>
+                <td>Reklam sunumu, (onay halinde) reklam kişiselleştirme, sıklık sınırlama, sahtecilik önleme</td>
+              </tr>
+              <tr>
+                <td><strong>Yaklaşık Konum</strong></td>
+                <td>IP adresinden çıkarılan genel konum (hassas GPS toplanmaz)</td>
+                <td>Bölgesel reklam sunumu, mevzuat uyumu ve güvenlik</td>
+              </tr>
+              <tr>
+                <td><strong>Uygulama ve Reklam Etkileşimleri</strong></td>
+                <td>Reklam gösterimleri, tıklamalar, uygulama açılış olayları</td>
+                <td>Reklam ölçümleme, analitik ve geçersiz trafik önleme</td>
+              </tr>
+              <tr>
+                <td><strong>Uygulama Bilgisi ve Tanılama</strong></td>
+                <td>Çökme kayıtları, donma oranı, SDK performans verileri</td>
+                <td>SDK kararlılığı, hata giderme ve güvenlik</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>Android Reklam Kimliği Uyumu</h3>
+        <ul>
+          <li>Sıfırlanabilir Android Reklam Kimliği (AAID), hiçbir zaman kalıcı donanım kimlikleriyle (IMEI, MAC adresi, SSAID) eşleştirilmez.</li>
+          <li>Reklam Kimliği, kimliğinizi doğrudan belirleyen kişisel bilgilerle birleştirilmez.</li>
+          <li>Android sistem ayarlarındaki <em>Reklam kimliğini sıfırla</em>, <em>Reklam kimliğini sil</em> ve <em>Reklam Kişiselleştirmeyi devre dışı bırak</em> tercihlerinize saygı gösterilir.</li>
+        </ul>
+
+        <h3>Aktarım Sırasında Veri Güvenliği</h3>
+        <p>
+          Google Mobile Ads SDK tarafından iletilen tüm ağ verileri modern şifreleme protokolleriyle (HTTPS / TLS)
+          aktarım sırasında şifrelenir.
+        </p>
+
+        <h3>Google Gizlilik ve İş Ortağı Politikaları</h3>
+        <ul>
+          <li>
+            Google'ın hizmetlerini kullanan site ve uygulamalardan elde ettiği verileri nasıl kullandığı:
+            <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">
+              https://policies.google.com/technologies/partner-sites
+            </a>
+          </li>
+          <li>
+            Google Gizlilik Politikası:
+            <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">
+              https://policies.google.com/privacy
+            </a>
+          </li>
+          <li>
+            Google AdMob ve AdSense Politikaları:
+            <a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener noreferrer">
+              https://support.google.com/admob/answer/6128543
+            </a>
+          </li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>4. Onay Yönetimi (AEA, Birleşik Krallık, İsviçre / GDPR ve Gizlilik Hakları)</h2>
+        <p>
+          Avrupa Ekonomik Alanı (AEA), Birleşik Krallık ve İsviçre'deki kullanıcılar için FENESTRA, yasal olarak gerekli
+          durumlarda kişiselleştirilmiş reklam ve mobil tanımlayıcı onayınızı almak amacıyla
+          <strong>Google User Messaging Platform (UMP) SDK</strong> kullanır.
+        </p>
+        <h3>Kişiselleştirilmiş Reklamları Yönetme veya Devre Dışı Bırakma</h3>
+        <ul>
+          <li>
+            <strong>Android Cihaz Ayarları:</strong> <em>Ayarlar &gt; Google &gt; Reklamlar</em> (veya
+            <em>Ayarlar &gt; Gizlilik &gt; Reklamlar</em>) bölümünden reklam kimliğinizi sıfırlayabilir, silebilir veya
+            reklam kişiselleştirmeyi kapatabilirsiniz.
+          </li>
+          <li>
+            <strong>Google Reklam Ayarları:</strong> Tercihlerinizi doğrudan
+            <a href="https://adssettings.google.com/" target="_blank" rel="noopener noreferrer">
+              https://adssettings.google.com/
+            </a>
+            adresinden yönetebilirsiniz.
+          </li>
+          <li>
+            <strong>Onayı Sıfırlama:</strong> Android Ayarlarından FENESTRA uygulama verilerini temizlemek yerel onay
+            durumunu sıfırlar ve uygun bölgelerde UMP onay formunun yeniden gösterilmesini sağlar.
+          </li>
+        </ul>
+        <p>
+          Bulunduğunuz bölgeye bağlı olarak (KVKK, AB/Birleşik Krallık GDPR veya ABD eyalet yasaları kapsamında)
+          kişisel verilerinize erişme, silinmesini talep etme, işlemeye itiraz etme ve verdiğiniz onayı dilediğiniz
+          zaman geri çekme haklarına sahip olabilirsiniz.
+        </p>
+      </section>
+
+      <section>
+        <h2>5. Çocukların Gizliliği (13+ Genel Kitle)</h2>
+        <p>
+          FENESTRA, <strong>13 yaş ve üzeri Genel Kitle</strong> için tasarlanmıştır (Google Mobile Ads içerik
+          derecelendirmesi <code>Teen</code> olarak yapılandırılmıştır). Oyun 13 yaşından küçük (veya ilgili bölgelerde
+          yasal rıza yaşının altındaki) çocuklara yönelik değildir.
+        </p>
+        <p>
+          13 yaş altındaki çocuklardan bilerek kişisel veri toplamıyoruz. Bir ebeveyn veya vasi olarak çocuğunuzun
+          kişisel veri paylaştığını düşünüyorsanız aşağıdaki e-posta adresinden bizimle iletişime geçebilirsiniz.
+        </p>
+      </section>
+
+      <section>
+        <h2>6. Gizlilik Politikası Değişiklikleri</h2>
+        <p>
+          Bu Gizlilik Politikası; oyundaki, SDK'lardaki veya yasal düzenlemelerdeki değişiklikleri yansıtmak üzere
+          zaman zaman güncellenebilir. Güncellemeler bu sayfada yeni "Son Güncelleme" tarihiyle yayınlanır.
+        </p>
+      </section>
+
+      <section>
+        <h2>7. İletişim</h2>
+        <p>
+          <strong>FENESTRA</strong> Gizlilik Politikası veya veri uygulamaları hakkında soru ve talepleriniz için
+          bizimle iletişime geçebilirsiniz:
+        </p>
+        <ul>
+          <li><strong>Geliştirici:</strong> Tenha Studio</li>
+          <li><strong>Uygulama:</strong> FENESTRA (<code>com.tenhastudio.fenestra</code>)</li>
+          <li>
+            <strong>Gizlilik İletişim E-postası:</strong>
+            <a href="mailto:contact@tenhastudio.com">contact@tenhastudio.com</a>
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <footer>
+      &copy; 2026 Tenha Studio &middot; FENESTRA
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      const btnEn = document.getElementById('btn-en');
+      const btnTr = document.getElementById('btn-tr');
+      const mainEn = document.getElementById('content-en');
+      const mainTr = document.getElementById('content-tr');
+      const titleEl = document.getElementById('page-title');
+
+      function setLang(lang) {
+        const isTr = lang === 'tr';
+        document.documentElement.lang = isTr ? 'tr' : 'en';
+        mainEn.hidden = isTr;
+        mainTr.hidden = !isTr;
+        btnEn.setAttribute('aria-pressed', String(!isTr));
+        btnTr.setAttribute('aria-pressed', String(isTr));
+        titleEl.textContent = isTr ? 'Gizlilik Politikası — FENESTRA' : 'Privacy Policy — FENESTRA';
+        document.querySelectorAll('[data-en][data-tr]').forEach(function (el) {
+          el.textContent = isTr ? el.getAttribute('data-tr') : el.getAttribute('data-en');
+        });
+      }
+
+      btnEn.addEventListener('click', function () { setLang('en'); });
+      btnTr.addEventListener('click', function () { setLang('tr'); });
+    })();
+  </script>
+</body>
+</html>
